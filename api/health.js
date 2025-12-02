@@ -1,0 +1,8 @@
+module.exports = async (req, res) => {
+  res.status(200).json({
+    status: 'ok',
+    timestamp: new Date().toISOString(),
+    service: 'Rafael Constructions API'
+  });
+};
+
